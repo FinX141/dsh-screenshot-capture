@@ -1,0 +1,43 @@
+{
+  "name": "dsh-screenshot-capture",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Screenshot a screen region straight into the composer as an image attachment, without writing a file.",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "screenshot"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FinX141/dsh-screenshot-capture.git"
+  },
+  "homepage": "https://github.com/FinX141/dsh-screenshot-capture#readme",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "capture.ps1",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

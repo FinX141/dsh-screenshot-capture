@@ -1,0 +1,21 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Selection frame: the region the user drags out. -->
+  <g stroke="#51CFDB" stroke-width="2" stroke-linecap="round">
+    <path d="M5.5 13V7.5A2 2 0 0 1 7.5 5.5H13" />
+    <path d="M23 5.5H28.5A2 2 0 0 1 30.5 7.5V13" />
+    <path d="M30.5 23V28.5A2 2 0 0 1 28.5 30.5H23" />
+    <path d="M13 30.5H7.5A2 2 0 0 1 5.5 28.5V23" />
+  </g>
+  <!-- Camera body with a genuinely transparent lens cutout. -->
+  <path
+    fill="url(#scc-body)"
+    fill-rule="evenodd"
+    d="M9.8 22.2V14.5A2 2 0 0 1 11.8 12.5H15.2L16.4 10.4H19.6L20.8 12.5H24.2A2 2 0 0 1 26.2 14.5V22.2A2 2 0 0 1 24.2 24.2H11.8A2 2 0 0 1 9.8 22.2ZM14.5 18.4A3.5 3.5 0 1 1 21.5 18.4A3.5 3.5 0 1 1 14.5 18.4Z"
+  />
+  <defs>
+    <linearGradient id="scc-body" x1="10" y1="10" x2="26" y2="25" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#86B8F5" />
+      <stop offset="1" stop-color="#5269E1" />
+    </linearGradient>
+  </defs>
+</svg>

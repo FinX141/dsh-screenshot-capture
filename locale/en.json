@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Screenshot to composer",
+    "description": "Adds a camera control beside the composer's send area. Activating it minimizes the app, lets you drag a rectangle over the screen, and puts that crop into the chat box as an image attachment ready to send. No screenshot file is written: the image is cropped and encoded in memory, then becomes a normal chat attachment. Windows only."
+  }
+}
