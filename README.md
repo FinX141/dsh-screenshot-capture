@@ -1,32 +1,20 @@
-# 聊天框截图 / Screenshot to composer
+# 聊天框截图
+
+[English](README.en.md) | 中文
 
 在聊天输入框的发送键旁边加一个截图键。点一下，Harness 窗口先最小化，屏幕上出现选区层：拖出一个矩形，松手后这块画面就直接变成聊天框里的图片附件，等你发送。按 `Esc` 或点右键取消。
 
-A camera control beside the composer's send area. It minimizes the window, shows a full-screen region picker over the frozen desktop, and drops the crop into the chat box as an image attachment.
-
 ![发送键旁的相机按钮与选区界面](docs/preview.png)
 
-## 安装 / Install
+## 安装
 
 只支持 **Windows**：需要 Harness 桌面版，或 Windows 上跑着的 `dsh web`。
-
-**中文**
 
 - **本地目录**：插件页 → 添加插件 → 选中本仓库目录。
 - **从 GitHub**：安装目标填
   `git+https://github.com/FinX141/dsh-screenshot-capture.git`
 
 装好后在 **插件** 页面确认 `screenshot-capture` 这一行是启用状态，然后新开一个会话，发送键旁边就会出现相机按钮。
-
-**English**
-
-Windows only — Harness Desktop, or `dsh web` running on Windows.
-
-- **Local directory**: Plugins → Add plugin → select this repository folder.
-- **From GitHub**: install target
-  `git+https://github.com/FinX141/dsh-screenshot-capture.git`
-
-Confirm the `screenshot-capture` row is enabled on the Plugins page, then start a new session: the camera button appears next to the send control.
 
 ## 行为
 
